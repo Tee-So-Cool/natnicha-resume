@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Natnicha Cruttaka — UX/UI Designer</title>
+    <title>Natnicha Cruttaka — Portfolio</title>
     <link
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap"
       rel="stylesheet"
@@ -91,20 +91,6 @@
         justify-content: center;
         padding: 60px 56px;
         position: relative;
-      }
-
-      .hero-right::after {
-        content: "UX/UI";
-        position: absolute;
-        top: 40px;
-        right: -20px;
-        font-family: "Playfair Display", serif;
-        font-size: 120px;
-        font-weight: 700;
-        color: rgba(196, 120, 90, 0.06);
-        line-height: 1;
-        pointer-events: none;
-        user-select: none;
       }
 
       .nav-label {
@@ -361,21 +347,17 @@
 
       .exp-grid {
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 2px;
       }
 
       .exp-card {
         background: rgba(255, 255, 255, 0.03);
         border: 1px solid rgba(212, 184, 150, 0.1);
-        padding: 44px;
+        padding: clamp(24px, 3.5vw, 44px);
         position: relative;
         overflow: hidden;
         transition: background 0.4s;
-      }
-
-      .exp-card-current {
-        grid-column: 1 / -1;
       }
 
       .exp-card:hover {
@@ -508,16 +490,6 @@
 
       .skill-tag:hover {
         background: var(--charcoal);
-        color: var(--warm-white);
-      }
-
-      .skill-tag.accent {
-        border-color: var(--terracotta);
-        color: var(--terracotta);
-      }
-
-      .skill-tag.accent:hover {
-        background: var(--terracotta);
         color: var(--warm-white);
       }
 
@@ -890,9 +862,6 @@
         .tools-grid {
           grid-template-columns: repeat(2, 1fr);
         }
-        .hero-right::after {
-          display: none;
-        }
         .scroll-hint {
           display: none;
         }
@@ -906,22 +875,22 @@
         <div class="profile-photo-wrap">
           <img
             src="./image/profile.png"
-            alt="Natnicha Cruttaka - UX/UI Designer"
+            alt="Natnicha Cruttaka"
           />
         </div>
-        <p class="hero-role">UX / UI Designer</p>
+        <p class="hero-role">Portfolio</p>
         <h1 class="hero-name">Natnicha<br /><em>Cruttaka</em></h1>
         <p class="hero-bio">
-          A detail-oriented professional passionate about understanding user
-          behavior and translating insights into meaningful digital experiences.
+          My background spans business development, business analysis, and
+          UX/UI design.
         </p>
       </div>
 
       <div class="hero-right">
         <p class="intro-tag">Available for opportunities</p>
         <h2 class="intro-headline">
-          Designing experiences<br />that <span>feel right</span><br />for
-          people.
+          I help teams understand customer needs and
+          <span>improve services.</span>
         </h2>
         <div class="hero-actions">
           <a href="mailto:cr.natnicha@gmail.com" class="cta-btn">
@@ -958,7 +927,7 @@
         <p class="section-label reveal">Work Experience</p>
         <h2 class="section-title reveal">Where I've <em>made an impact</em></h2>
         <div class="exp-grid">
-          <div class="exp-card exp-card-current reveal">
+          <div class="exp-card reveal">
             <span class="exp-num">01</span>
             <p class="exp-company">Medlift</p>
             <h3 class="exp-role">Business Development</h3>
@@ -1031,24 +1000,33 @@
             <h2 class="section-title reveal">Skills &<br /><em>Expertise</em></h2>
 
             <div class="skill-category reveal">
-              <p class="skill-cat-label">UX Design</p>
+              <p class="skill-cat-label">Business Analysis</p>
               <div class="skill-tags">
-                <span class="skill-tag accent">User Research</span>
-                <span class="skill-tag accent">Information Architecture</span>
-                <span class="skill-tag accent">Wireframing & Prototyping</span>
-                <span class="skill-tag accent">Usability Testing</span>
-                <span class="skill-tag accent">UX Writing</span>
+                <span class="skill-tag">Requirements Gathering</span>
+                <span class="skill-tag">Process &amp; Workflow Analysis</span>
+                <span class="skill-tag">Customer Journey Mapping</span>
+                <span class="skill-tag">Customer Insight Analysis</span>
               </div>
             </div>
 
             <div class="skill-category reveal">
-              <p class="skill-cat-label">Soft Skills</p>
+              <p class="skill-cat-label">UX/UI Design</p>
               <div class="skill-tags">
-                <span class="skill-tag">Customer Insight Analysis</span>
-                <span class="skill-tag">Problem Solving</span>
-                <span class="skill-tag">Analytical Thinking</span>
-                <span class="skill-tag">Cross-functional Collaboration</span>
-                <span class="skill-tag">Communication & Presentation</span>
+                <span class="skill-tag">User Research</span>
+                <span class="skill-tag">Information Architecture</span>
+                <span class="skill-tag">Wireframing &amp; Prototyping</span>
+                <span class="skill-tag">Usability Testing</span>
+                <span class="skill-tag">UX Writing</span>
+              </div>
+            </div>
+
+            <div class="skill-category reveal">
+              <p class="skill-cat-label">Business Development</p>
+              <div class="skill-tags">
+                <span class="skill-tag">Client Acquisition</span>
+                <span class="skill-tag">Merchant Onboarding</span>
+                <span class="skill-tag">Lead Tracking</span>
+                <span class="skill-tag">Stakeholder Communication</span>
               </div>
             </div>
           </div>
@@ -1059,6 +1037,11 @@
             </p>
             <div style="height: 48px"></div>
             <div class="tools-grid reveal">
+              <div class="tool-item">
+                <img class="tool-icon" src="image/tools/excel.svg" alt="Excel logo" />
+                <div class="tool-name">Excel</div>
+                <div class="tool-desc">Data Analysis</div>
+              </div>
               <div class="tool-item">
                 <img class="tool-icon" src="image/tools/figma.svg" alt="Figma logo" />
                 <div class="tool-name">Figma</div>
@@ -1080,11 +1063,6 @@
                 <div class="tool-desc">Customer Insight</div>
               </div>
               <div class="tool-item">
-                <img class="tool-icon" src="image/tools/excel.svg" alt="Excel logo" />
-                <div class="tool-name">Excel</div>
-                <div class="tool-desc">Data Analysis</div>
-              </div>
-              <div class="tool-item">
                 <img class="tool-icon canva-icon" src="image/tools/canva.svg" alt="Canva logo" />
                 <div class="tool-name">Canva</div>
                 <div class="tool-desc">Presentation</div>
@@ -1103,8 +1081,7 @@
     <!-- ── PROJECT ── -->
     <section class="project-section" id="projects">
       <div class="container">
-        <p class="section-label reveal">Business Analysis</p>
-        <h2 class="section-title reveal">Case Studies</h2>
+        <h2 class="section-title reveal">Projects &amp; Case Studies</h2>
         <div class="case-study-list">
           <article class="project-card reveal">
             <div class="project-left">
@@ -1253,7 +1230,7 @@
           >
         </div>
         <p class="footer-copy">
-          © 2025 Natnicha Cruttaka · UX/UI Designer · Bangkok, Thailand
+          © 2025 Natnicha Cruttaka · Bangkok, Thailand
         </p>
       </div>
     </footer>
