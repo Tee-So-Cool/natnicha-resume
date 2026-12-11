@@ -374,6 +374,10 @@
         transition: background 0.4s;
       }
 
+      .exp-card-current {
+        grid-column: 1 / -1;
+      }
+
       .exp-card:hover {
         background: rgba(196, 120, 90, 0.07);
       }
@@ -635,10 +639,21 @@
         margin-bottom: 32px;
       }
 
-      .project-highlights {
-        display: flex;
-        flex-direction: column;
-        gap: 16px;
+      .case-study-list {
+        display: grid;
+        gap: 24px;
+      }
+
+      .case-study-points {
+        display: grid;
+        gap: 14px;
+        padding-left: 20px;
+        font-size: 15px;
+        line-height: 1.7;
+      }
+
+      .case-study-points li::marker {
+        color: var(--terracotta);
       }
 
       .project-actions {
@@ -710,26 +725,6 @@
 
       .project-entry:hover .project-entry-arrow svg {
         transform: translateX(4px);
-      }
-
-      .highlight-item {
-        display: grid;
-        grid-template-columns: auto 1fr;
-        gap: 16px;
-        align-items: start;
-      }
-
-      .highlight-num {
-        font-family: "Playfair Display", serif;
-        font-size: 13px;
-        color: var(--terracotta);
-        padding-top: 2px;
-      }
-
-      .highlight-text {
-        font-size: 13px;
-        line-height: 1.6;
-        color: var(--charcoal);
       }
 
       /* ── EDUCATION & LANGUAGES ── */
@@ -878,6 +873,10 @@
         .project-card {
           grid-template-columns: 1fr;
         }
+        .case-study-list .project-left,
+        .case-study-list .project-right {
+          padding: 32px;
+        }
         .project-actions {
           grid-template-columns: 1fr;
         }
@@ -959,8 +958,29 @@
         <p class="section-label reveal">Work Experience</p>
         <h2 class="section-title reveal">Where I've <em>made an impact</em></h2>
         <div class="exp-grid">
-          <div class="exp-card reveal">
+          <div class="exp-card exp-card-current reveal">
             <span class="exp-num">01</span>
+            <p class="exp-company">Medlift</p>
+            <h3 class="exp-role">Business Development</h3>
+            <p class="exp-period">May 2026–Present</p>
+            <ul class="exp-list">
+              <li>
+                Onboarded four beauty and wellness merchants in Bangkok onto Medlift’s
+                service-booking platform.
+              </li>
+              <li>
+                Gathered merchant requirements through structured questioning and
+                briefed the product team in Malaysia.
+              </li>
+              <li>Recommended UX/UI improvements for the Medlift app.</li>
+              <li>
+                Tracked merchant leads and onboarding progress from initial contact
+                through setup.
+              </li>
+            </ul>
+          </div>
+          <div class="exp-card reveal">
+            <span class="exp-num">02</span>
             <p class="exp-company">ThaiGL</p>
             <h3 class="exp-role">UX/UI Designer</h3>
             <p class="exp-period">Jul 2024 – Nov 2025 · Bangkok, Thailand</p>
@@ -984,7 +1004,7 @@
             </ul>
           </div>
           <div class="exp-card reveal">
-            <span class="exp-num">02</span>
+            <span class="exp-num">03</span>
             <p class="exp-company">Sansuisha</p>
             <h3 class="exp-role">UI / Web Design Intern</h3>
             <p class="exp-period">Apr 2023 – Sep 2023 · Utsunomiya, Japan</p>
@@ -1083,90 +1103,120 @@
     <!-- ── PROJECT ── -->
     <section class="project-section" id="projects">
       <div class="container">
-        <p class="section-label reveal">Case Study</p>
-        <h2 class="section-title reveal">Featured <em>Project</em></h2>
-        <div class="project-card reveal">
-          <div class="project-left">
-            <p class="tag">UX Research</p>
-            <h3>Customer Experience<br />Improvement</h3>
-          </div>
-          <div class="project-right">
-            <p>
-              A comprehensive UX research initiative focused on analyzing a
-              digital service platform to uncover friction points in the user
-              journey and identify opportunities for meaningful improvement.
-            </p>
-            <div class="project-highlights">
-              <div class="highlight-item">
-                <span class="highlight-num">01</span>
-                <span class="highlight-text"
-                  >Analyzed full user journey on a digital service platform to
-                  identify the most common pain points and drop-off
-                  moments</span
-                >
-              </div>
-              <div class="highlight-item">
-                <span class="highlight-num">02</span>
-                <span class="highlight-text"
-                  >Identified opportunities to reduce friction and improve user
-                  engagement at key touchpoints</span
-                >
-              </div>
-              <div class="highlight-item">
-                <span class="highlight-num">03</span>
-                <span class="highlight-text"
-                  >Proposed actionable UX solutions to enhance user satisfaction
-                  and unlock new business growth opportunities</span
-                >
-              </div>
+        <p class="section-label reveal">Business Analysis</p>
+        <h2 class="section-title reveal">Case Studies</h2>
+        <div class="case-study-list">
+          <article class="project-card reveal">
+            <div class="project-left">
+              <h3>
+                Merchant Onboarding Process Improvement — Service-Booking App
+              </h3>
             </div>
-            <div class="project-actions">
-              <a href="uxui.html" class="project-entry">
-                <span>
-                  <span class="project-entry-label">Digital Experience</span>
-                  <span class="project-entry-title">UX/UI Projects</span>
-                  <span class="project-entry-text">
-                    System redesigns, website improvements, and interface
-                    concepts focused on clearer user workflows.
-                  </span>
-                </span>
-                <span class="project-entry-arrow">
-                  View Work
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                    <path
-                      d="M3 8h10M9 4l4 4-4 4"
-                      stroke="currentColor"
-                      stroke-width="1.5"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    />
-                  </svg>
-                </span>
-              </a>
-              <a href="graphic.html" class="project-entry">
-                <span>
-                  <span class="project-entry-label">Visual Design</span>
-                  <span class="project-entry-title">Graphic Design Projects</span>
-                  <span class="project-entry-text">
-                    Promotional materials, product visuals, branded assets, and
-                    social media design for ThaiGL.
-                  </span>
-                </span>
-                <span class="project-entry-arrow">
-                  View Work
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                    <path
-                      d="M3 8h10M9 4l4 4-4 4"
-                      stroke="currentColor"
-                      stroke-width="1.5"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    />
-                  </svg>
-                </span>
-              </a>
+            <div class="project-right">
+              <ul class="case-study-points">
+                <li>
+                  Mapped the As-Is merchant onboarding process (lead → document submission
+                  → store listing → first booking) and identified bottlenecks causing
+                  delays and drop-offs.
+                </li>
+                <li>
+                  Designed the To-Be process and documented it in a BRD with user stories,
+                  BPMN process flows, and wireframes.
+                </li>
+                <li>
+                  Defined success metrics (time-to-onboard, onboarding completion rate) to
+                  measure impact.
+                </li>
+              </ul>
             </div>
-          </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-left">
+              <h3>
+                Call Center Self-Service Adoption
+              </h3>
+            </div>
+            <div class="project-right">
+              <ul class="case-study-points">
+                <li>
+                  Mapped the home internet support journey and analyzed feedback to
+                  identify barriers to self-service.
+                </li>
+                <li>
+                  Designed a future-state journey and defined requirements for clearer
+                  SMS, real-time technician tracking, simplified issue reporting, and an
+                  accessible app mode.
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-left">
+              <h3>
+                Chiang Rai Tourism Strategic Roadmap &amp; CR-One Platform
+              </h3>
+            </div>
+            <div class="project-right">
+              <ul class="case-study-points">
+                <li>
+                  Analyzed 2009–2014 tourism data and found visitor growth of 70% to
+                  2.86M. In 2014, occupancy was 38.69% in Chiang Rai and 58.93%
+                  nationwide.
+                </li>
+                <li>
+                  Proposed a 2015 roadmap to extend stays, attract high-value visitors,
+                  and cross-sell local services. Outlined CR-One, a two-sided platform
+                  concept for AI routing, service bundles, and partner bookings.
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="project-actions">
+          <a href="uxui.html" class="project-entry">
+            <span>
+              <span class="project-entry-label">Digital Experience</span>
+              <span class="project-entry-title">UX/UI Projects</span>
+              <span class="project-entry-text">
+                System redesigns, website improvements, and interface
+                concepts focused on clearer user workflows.
+              </span>
+            </span>
+            <span class="project-entry-arrow">
+              View Work
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path
+                  d="M3 8h10M9 4l4 4-4 4"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+          </a>
+          <a href="graphic.html" class="project-entry">
+            <span>
+              <span class="project-entry-label">Visual Design</span>
+              <span class="project-entry-title">Graphic Design Projects</span>
+              <span class="project-entry-text">
+                Promotional materials, product visuals, branded assets, and
+                social media design for ThaiGL.
+              </span>
+            </span>
+            <span class="project-entry-arrow">
+              View Work
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path
+                  d="M3 8h10M9 4l4 4-4 4"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+          </a>
         </div>
       </div>
     </section>
