@@ -41,12 +41,6 @@ Apr 2023 – Sep 2023 · Utsunomiya, Japan
 
 ## Projects / Case Studies
 
-### Merchant Onboarding Process Improvement — Service-Booking App (Case Study)
-
-- Mapped the As-Is merchant onboarding process (lead → document submission → store listing → first booking) and identified bottlenecks causing delays and drop-offs.
-- Designed the To-Be process and documented it in a BRD with user stories, BPMN process flows, and wireframes.
-- Defined success metrics (time-to-onboard, onboarding completion rate) to measure impact.
-
 ### Call Center Self-Service Adoption (BA Case Study)
 
 - Mapped the home internet support journey and analyzed feedback to identify barriers to self-service.
